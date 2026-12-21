@@ -918,3 +918,76 @@
 .closing-section .closing-logo {
     filter: brightness(0) invert(1) drop-shadow(0 2px 5px rgba(0,0,0,.35)) !important;
 }
+/* ==========================================
+   ITINERARIO DE LA BODA
+========================================== */
+
+.event-section .wedding-schedule {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    margin: 18px auto;
+    width: 100%;
+}
+
+.event-section .schedule-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+}
+
+.event-section .schedule-icon {
+    color: #f2d9a3;
+    font-size: 27px;
+    line-height: 1;
+}
+
+.event-section .schedule-time {
+    color: #f2d9a3;
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 1.3;
+    text-shadow: 0 2px 5px rgba(0,0,0,.5);
+}
+
+.event-section .schedule-label {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 400;
+    text-shadow: 0 2px 5px rgba(0,0,0,.5);
+}
+
+.event-section .schedule-line {
+    width: 1px;
+    height: 18px;
+    background: #f2d9a3;
+    margin: 3px auto;
+}
+
+/* ADAPTACIÓN PARA CELULARES */
+
+@media (max-width: 768px) {
+
+    .event-section .wedding-schedule {
+        margin: 14px auto;
+        gap: 4px;
+    }
+
+    .event-section .schedule-time {
+        font-size: 19px;
+    }
+
+    .event-section .schedule-label {
+        font-size: 13px;
+    }
+
+    .event-section .schedule-icon {
+        font-size: 24px;
+    }
+
+    .event-section .schedule-line {
+        height: 14px;
+    }
+}
