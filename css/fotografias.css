@@ -1,0 +1,920 @@
+/* Sofía & Aarón | Ajustes visuales y fotografías.
+   Cargar después de styles.css y sobre.css.
+   Se conserva el orden de cascada de los estilos activos. */
+
+.hero {
+    width: 100%;
+    max-width: none !important;
+}
+.hero .hero-content {
+    min-height: calc(100svh - 48px);
+    padding-top: clamp(12px,5vh,65px);
+}
+.countdown-section, .rsvp-section {
+    position: relative;
+    isolation: isolate;
+    max-width: none !important;
+    width: 100%;
+}
+.closing-section {
+    position: relative;
+    isolation: isolate;
+    max-width: none !important;
+}
+.countdown-section {
+    min-height: 75svh;
+    display: grid;
+    place-items: center;
+}
+.countdown-section .section-container {
+    border: 1px solid #e7d4ab90;
+    border-radius: 20px;
+    padding: clamp(24px,5vw,55px) 15px;
+    max-width: 650px;
+    width: 100%;
+}
+.countdown-section .countdown-item {
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+}
+.countdown-section .countdown-item span {
+    font-size: clamp(2rem,8vw,4rem);
+}
+.story-section, .gallery-section {
+    background: #faf7f0 !important;
+}
+.proposal-block {
+    margin-top: 60px;
+}
+.photo-sequence {
+    overflow: visible !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    border: 0 !important;
+    padding: 0 !important;
+}
+.gallery-slider {
+    max-width: 1100px !important;
+    overflow: visible !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    border: 0 !important;
+    padding: 0 !important;
+}
+.sequence-frame, .gallery-slides {
+    display: flex !important;
+    position: relative;
+    gap: 14px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: thin;
+    scrollbar-color: #b89b65 transparent;
+    aspect-ratio: auto !important;
+    height: auto !important;
+    padding: 8px 2px 16px;
+}
+.photo-sequence .gallery-slide {
+    opacity: 1 !important;
+    transform: none !important;
+    pointer-events: auto !important;
+    display: flex !important;
+    flex: 0 0 82%;
+    scroll-snap-align: center;
+    overflow: hidden;
+    border: 1px solid #c7ae7d;
+    border-radius: 12px;
+    background: #ede7dc;
+}
+.gallery-slider .gallery-slide {
+    position: relative !important;
+    inset: auto !important;
+    opacity: 1 !important;
+    transform: none !important;
+    pointer-events: auto !important;
+    display: flex !important;
+    scroll-snap-align: center;
+    overflow: hidden;
+    border: 1px solid #c7ae7d;
+    border-radius: 12px;
+    background: #ede7dc;
+}
+.photo-sequence .gallery-slide img {
+    object-fit: contain !important;
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+.gallery-slider .gallery-slide img {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+.photo-sequence .gallery-indicator, .gallery-slider .gallery-indicator {
+    position: static !important;
+    transform: none !important;
+    background: none !important;
+    color: #735b36 !important;
+    margin: 8px auto;
+}
+.gallery-nav {
+    background: #292820b8 !important;
+    color: #fff !important;
+    border: 1px solid #e4d2a6 !important;
+    top: 45% !important;
+    z-index: 5 !important;
+}
+.romantic-photo {
+    max-width: none !important;
+    width: 100%;
+    height: 65svh;
+}
+.romantic-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 40%;
+}
+.rsvp-section {
+    padding-block: 80px !important;
+}
+.rsvp-section .section-container {
+    max-width: 650px;
+    padding: 30px 20px;
+    border: 1px solid #d5bc8870;
+    border-radius: 20px;
+}
+.rsvp-section .guest-pass {
+    background: #fffaf0 !important;
+    color: #29251f !important;
+}
+.rsvp-section .rsvp-decline-button {
+    border-color: #e4d2a6 !important;
+    background: transparent !important;
+}
+.closing-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+@media (min-width:800px) {
+    .photo-sequence .gallery-slide, .gallery-slider .gallery-slide {
+        flex-basis: 31%;
+    }
+    .story-section .section-container, .gallery-section .section-container {
+        max-width: 1100px !important;
+    }
+    .romantic-photo {
+        height: 75svh;
+    }
+}
+.gallery-slider .gallery-nav {
+    display: grid;
+    place-items: center;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    width: 42px;
+    height: 42px;
+    line-height: 1;
+    top: calc((100% - 48px)/2) !important;
+}
+.photo-sequence .gallery-nav {
+    display: grid;
+    place-items: center;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    width: 42px;
+    height: 42px;
+    line-height: 1;
+}
+.gallery-nav svg {
+    display: block;
+    flex: none;
+}
+.gallery-section .gallery {
+    width: 100%;
+    max-width: 560px;
+}
+.gallery-section .gallery-slider {
+    transform: none;
+    border-radius: 12px;
+}
+.gallery-slider .gallery-slides {
+    gap: 0;
+    padding: 0;
+    min-height: 0 !important;
+    scrollbar-width: none;
+}
+.gallery-slider .gallery-slides::-webkit-scrollbar {
+    display: none;
+}
+.gallery-slider .gallery-slide {
+    box-sizing: border-box;
+    flex: 0 0 100%;
+    width: 100%;
+    height: auto !important;
+    aspect-ratio: 4/5;
+    min-height: 0 !important;
+    max-height: none;
+}
+.gallery-slider .gallery-slide img {
+    min-height: 0 !important;
+    max-height: none !important;
+    object-fit: contain !important;
+}
+.event-section .location-buttons .button {
+    background: var(--butter) !important;
+    color: #fff !important;
+    border: 1px solid var(--butter) !important;
+    flex: 1 1 0;
+    justify-content: center;
+}
+.event-section .location-buttons .button-icon {
+    color: #fff !important;
+}
+.dress-section .dress-tips {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 0 20px;
+    text-align: center;
+}
+.dress-section .dress-tip {
+    display: block;
+    min-width: 0;
+    padding: 20px 0;
+}
+.dress-section .dress-tip:nth-child(2) {
+    border-left: 1px solid var(--line);
+    padding-left: 14px;
+}
+.dress-section .dress-tip:last-child {
+    grid-column: 1/-1;
+}
+@media (max-width:480px) {
+    .dress-section .dress-tips {
+        gap: 0 10px;
+    }
+    .dress-section .dress-tip:nth-child(2) {
+        padding-left: 10px;
+    }
+    .dress-section .dress-tip p {
+        font-size: .92rem;
+        line-height: 1.6;
+    }
+}
+.romantic-photo[hidden] {
+    display: none !important;
+}
+.gallery-slide .photo-placeholder {
+    min-height: 0 !important;
+    height: 100%;
+    width: 100%;
+    color: #735b36;
+}
+.hero, .closing-section {
+    color: #29251f !important;
+}
+.countdown-section, .rsvp-section {
+    background: #faf7f0 !important;
+    color: #29251f !important;
+}
+.hero .hero-content {
+    justify-content: center;
+}
+.hero .hero-names {
+    flex-direction: column !important;
+    text-shadow: none;
+}
+.hero .hero-phrase {
+    margin-top: 35px;
+}
+.countdown-section .section-container, .rsvp-section .section-container {
+    background: #fffaf0;
+    border-color: #d5bc88;
+    backdrop-filter: none;
+}
+.countdown-section .countdown-item span {
+    color: #947341 !important;
+}
+.countdown-section .eyebrow, .countdown-section small, .countdown-section .countdown-note, .rsvp-section .section-title, .rsvp-section .section-text, .rsvp-section .eyebrow, .rsvp-section label, .rsvp-section .form-message {
+    color: #29251f !important;
+}
+.rsvp-section .rsvp-decline-button {
+    color: #947341 !important;
+}
+.closing-section .closing-content {
+    text-shadow: none;
+}
+.dress-section .dress-tip {
+    border-bottom: 0 !important;
+}
+.photo-sequence {
+    max-width: 560px !important;
+}
+.sequence-stage {
+    position: relative;
+}
+.photo-sequence .sequence-frame {
+    display: block !important;
+    aspect-ratio: 4/5 !important;
+    width: 100%;
+    height: auto !important;
+    padding: 0;
+    overflow: hidden;
+}
+.photo-sequence .gallery-slide {
+    width: 100%;
+    height: 100% !important;
+    position: absolute !important;
+    inset: 0 !important;
+    box-sizing: border-box;
+}
+.photo-sequence .gallery-nav {
+    top: 50% !important;
+    transform: translateY(-50%);
+}
+.proposal-progress {
+    display: grid;
+    grid-template-columns: repeat(12,minmax(0,1fr));
+    gap: 4px;
+    margin: 12px 0 0;
+}
+.proposal-step {
+    appearance: none;
+    background: none;
+    border: 0;
+    border-top: 4px solid #ded3be;
+    color: #78684e;
+    padding: 8px 0 5px;
+    font: 600 12px var(--sans);
+    cursor: pointer;
+    min-width: 0;
+}
+.proposal-step.active {
+    border-top-color: #947341;
+    color: #735b36;
+}
+.proposal-step:focus-visible {
+    outline: 2px solid #947341;
+    outline-offset: 2px;
+}
+.hero {
+    background: linear-gradient( rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.30) ), url("../assets/img/portada-desktop.jpg") center center / cover no-repeat !important;
+    min-height: 100svh !important;
+}
+.hero .hero-names span, .hero .hero-phrase, .hero .discover, .hero .discover-arrow {
+    color: #ffffff !important;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.35) !important;
+}
+.hero .hero-names {
+    font-size: clamp(3.5rem, 10vw, 6.5rem) !important;
+    line-height: 0.95 !important;
+    gap: 0 !important;
+}
+.hero .hero-content {
+    width: 95% !important;
+    max-width: 1000px !important;
+    transform: translateY(18vh);
+}
+.hero .hero-phrase {
+    max-width: 100% !important;
+    white-space: nowrap;
+    font-size: clamp(0.65rem, 2.2vw, 1.1rem) !important;
+}
+@media (max-width: 768px) {
+    .hero {
+        background-position: 55% center !important;
+    }
+    .hero .hero-names {
+        font-size: clamp(3.5rem, 15vw, 5rem) !important;
+    }
+    .hero .hero-content {
+        transform: translateY(20vh);
+    }
+}
+.welcome-section {
+    background-color: #faf7f0 !important;
+    background-image: linear-gradient( rgba(250, 247, 240, 0.20), rgba(250, 247, 240, 0.20) ), url("../assets/img/papel-artesanal.png") !important;
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+}
+#contador {
+    min-height: 65svh !important;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+}
+#contador .section-container {
+    padding: 20px 10px !important;
+    margin: 0 auto !important;
+}
+#contador .countdown, #contador .countdown-item {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+#contador .eyebrow, #contador .countdown-item span, #contador .countdown-item small, #contador .countdown-note {
+    text-shadow: 0 2px 5px rgba(0, 0, 0, 0.65), 0 4px 12px rgba(0, 0, 0, 0.30) !important;
+}
+@media (max-width: 768px) {
+    #contador {
+        width: 100% !important;
+        aspect-ratio: 2048 / 1365 !important;
+    }
+    #contador .countdown {
+        display: grid !important;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        margin: 15px auto !important;
+        max-width: 85% !important;
+    }
+    #contador .countdown-item {
+        min-width: 0 !important;
+    }
+    #contador .eyebrow {
+        margin: 0 0 8px !important;
+    }
+    #contador .countdown-note {
+        margin: 8px 0 0 !important;
+    }
+}
+#contador {
+    background: linear-gradient( rgba(0, 0, 0, 0.08), rgba(0, 0, 0, 0.12) ), url("../assets/img/contador.jpg") center / cover no-repeat !important;
+}
+#contador .section-container {
+    background: rgba(0, 0, 0, 0.25) !important;
+    border: 1px solid rgba(197, 171, 124, 0.70) !important;
+    border-radius: 16px !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12) !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+}
+#contador .countdown-item span {
+    color: #f2d9a3 !important;
+    text-shadow: 0 2px 5px rgba(0, 0, 0, 0.50);
+}
+#contador .eyebrow, #contador .countdown-item small, #contador .countdown-note {
+    color: #ffffff !important;
+    text-shadow: 0 2px 5px rgba(0, 0, 0, 0.50);
+}
+@media (max-width: 768px) {
+    #contador {
+        aspect-ratio: 2048 / 1365;
+        background-size: 100% 100%, contain !important;
+        background-position: center !important;
+        min-height: 0 !important;
+        height: auto !important;
+        padding: 10px !important;
+        box-sizing: border-box;
+    }
+    #contador .section-container {
+        width: 90% !important;
+        padding: 14px 8px !important;
+        box-sizing: border-box;
+    }
+    #contador .countdown {
+        margin-top: 12px !important;
+        gap: 4px !important;
+    }
+    #contador .countdown-item {
+        padding: 5px 0 !important;
+    }
+    #contador .countdown-item span {
+        font-size: clamp(22px, 7vw, 36px) !important;
+    }
+    #contador .countdown-item small {
+        font-size: 10px !important;
+        margin-top: 4px !important;
+    }
+    #contador .eyebrow {
+        font-size: 11px !important;
+        margin-bottom: 8px !important;
+    }
+    #contador .countdown-note {
+        font-size: 12px !important;
+        margin-top: 12px !important;
+    }
+}
+.story-section .section-container, .story-section .proposal-block, .story-section .photo-sequence {
+    background: transparent !important;
+}
+.story-section {
+    background-color: #faf7f0 !important;
+    background-image: linear-gradient( rgba(250, 247, 240, 0.20), rgba(250, 247, 240, 0.20) ), url("../assets/img/papel-artesanal.png") !important;
+    background-size: 100% 100%, 750px 750px !important;
+    background-repeat: no-repeat, repeat !important;
+    background-position: center, top center !important;
+    background-attachment: scroll !important;
+}
+#proposal-slider .sequence-frame {
+    aspect-ratio: 4 / 5 !important;
+    overflow: hidden !important;
+    background: transparent !important;
+}
+#proposal-slider .gallery-slide {
+    width: 100% !important;
+    height: 100% !important;
+}
+#proposal-slider .gallery-slide img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+    object-position: center !important;
+    display: block !important;
+}
+.event-section {
+    background: linear-gradient( rgba(0, 0, 0, 0.20), rgba(0, 0, 0, 0.25) ), url("../assets/img/celebracion.jpg") center / cover no-repeat !important;
+}
+.event-section .section-container {
+    background: transparent !important;
+}
+.event-section .wedding-arch {
+    background: rgba(0, 0, 0, 0.20) !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+}
+.event-section .eyebrow, .event-section .arch-small, .event-section .arch-ampersand, .event-section .arch-content h3, .event-section .venue, .event-section .arch-content p {
+    color: #ffffff !important;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+}
+@media (max-width: 768px) {
+    .event-section {
+        background-position: center center !important;
+        background-size: cover !important;
+    }
+}
+.punctuality-section {
+    background: linear-gradient( rgba(0, 0, 0, 0.20), rgba(0, 0, 0, 0.30) ), url("../assets/img/puntualidad.jpg") center / cover no-repeat !important;
+    aspect-ratio: 2048 / 1365;
+    min-height: 0 !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    padding: 20px !important;
+}
+.punctuality-section .section-container {
+    background: transparent !important;
+    box-shadow: none !important;
+    border: none !important;
+}
+.punctuality-section .punctuality-clock {
+    color: #f2d9a3 !important;
+    filter: drop-shadow( 0 2px 5px rgba(0, 0, 0, 0.35) );
+}
+.punctuality-section .punctuality-copy {
+    color: #ffffff !important;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.65);
+}
+@media (max-width: 768px) {
+    .punctuality-section .section-container {
+        width: 100% !important;
+        padding: 8px !important;
+    }
+    .punctuality-section .punctuality-clock {
+        width: 48px !important;
+        height: 48px !important;
+    }
+    .punctuality-section .punctuality-copy {
+        font-size: 13px !important;
+        line-height: 1.5 !important;
+        margin: 8px auto 0 !important;
+    }
+}
+.punctuality-section {
+    width: 100% !important;
+    margin: 0 !important;
+    border: none !important;
+    background-size: cover !important;
+    background-position: center !important;
+}
+@media (max-width: 768px) {
+    .punctuality-section {
+        aspect-ratio: 2048 / 1365 !important;
+        height: auto !important;
+        min-height: 0 !important;
+        background-size: cover !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+}
+.dress-section {
+    background-color: #faf7f0 !important;
+    background-image: linear-gradient( rgba(250, 247, 240, 0.20), rgba(250, 247, 240, 0.20) ), url("../assets/img/papel-artesanal.png") !important;
+    background-size: 100% 100%, 750px auto !important;
+    background-repeat: no-repeat, repeat !important;
+    background-position: center, top center !important;
+}
+.dress-section .section-container {
+    background: transparent !important;
+}
+.gift-section {
+    width: 100% !important;
+    aspect-ratio: 2048 / 1365;
+    min-height: 0 !important;
+    margin: 0 !important;
+    border: none !important;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px !important;
+}
+.gift-section .eyebrow, .gift-section .gift-copy, .gift-section .gift-copy em {
+    color: #ffffff !important;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.65);
+}
+.gift-section .gift-envelope {
+    color: #f2d9a3 !important;
+    background: transparent !important;
+    filter: drop-shadow( 0 2px 4px rgba(0, 0, 0, 0.35) );
+}
+@media (max-width: 768px) {
+    .gift-section {
+        aspect-ratio: 2048 / 1365 !important;
+        padding: 12px !important;
+        height: auto !important;
+    }
+    .gift-section .eyebrow {
+        font-size: 12px !important;
+    }
+    .gift-section .gift-copy {
+        font-size: 13px !important;
+    }
+    .gift-section .gift-envelope {
+        font-size: 32px !important;
+    }
+}
+.gift-section .section-container {
+    border-radius: 16px !important;
+    width: 85% !important;
+    max-width: 480px !important;
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 20px 18px !important;
+    margin: 0 auto !important;
+    box-sizing: border-box;
+}
+@media (max-width: 768px) {
+    .gift-section .section-container {
+        width: 85% !important;
+        padding: 14px 12px !important;
+    }
+    .gift-section .eyebrow {
+        margin-top: 0 !important;
+        margin-bottom: 8px !important;
+    }
+    .gift-section .gift-copy {
+        margin: 0 !important;
+        line-height: 1.5 !important;
+    }
+    .gift-section .gift-envelope {
+        margin-top: 8px !important;
+        margin-bottom: 0 !important;
+    }
+}
+.gift-section {
+    position: relative !important;
+    overflow: hidden !important;
+    isolation: isolate;
+    background: none !important;
+}
+.gift-section::before {
+    content: "";
+    position: absolute;
+    inset: -12px;
+    background: linear-gradient( rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.35) ), url("../assets/img/regalo.jpg") center / cover no-repeat;
+    filter: blur(4px);
+    z-index: -1;
+}
+.gift-section .section-container {
+    position: relative !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+}
+#rsvp {
+    position: relative !important;
+    isolation: isolate;
+    overflow: hidden !important;
+    background: none !important;
+}
+#rsvp .section-container {
+    position: relative !important;
+    min-height: 0 !important;
+    height: auto !important;
+    box-sizing: border-box;
+}
+#rsvp .eyebrow {
+    margin: 0 0 6px !important;
+}
+#rsvp .section-title {
+    line-height: 1.15 !important;
+}
+#rsvp .section-text {
+    margin: 0 auto 12px !important;
+    line-height: 1.5 !important;
+}
+#rsvp .guest-pass {
+    min-height: 0 !important;
+    height: auto !important;
+}
+#rsvp .pass-label {
+    margin: 0 0 5px !important;
+}
+#rsvp #guest-family {
+    margin: 4px 0 !important;
+    line-height: 1.15 !important;
+}
+#rsvp .pass-divider {
+    margin: 10px auto !important;
+}
+#rsvp .guest-pass p:last-child {
+    margin: 0 !important;
+}
+#rsvp .rsvp-form label {
+    margin: 10px 0 5px !important;
+}
+#rsvp .rsvp-form input {
+    min-height: 44px !important;
+    padding: 10px 12px !important;
+}
+#rsvp .rsvp-button, #rsvp .rsvp-decline-button {
+    margin-top: 10px !important;
+}
+#rsvp .form-message:empty {
+    display: none !important;
+}
+#rsvp {
+    background-color: #faf7f0 !important;
+    background-image: url("../assets/img/papel-artesanal.png") !important;
+    background-size: 750px auto !important;
+    background-repeat: repeat !important;
+    background-position: top center !important;
+    padding: 40px 20px !important;
+    margin: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+    height: auto !important;
+    min-height: 0 !important;
+}
+#rsvp::before, #rsvp::after {
+    content: none !important;
+    display: none !important;
+}
+#rsvp .section-container, #rsvp .rsvp-card, #rsvp .rsvp-form {
+    background: transparent !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+}
+#rsvp .section-container {
+    width: 100% !important;
+    max-width: 540px !important;
+    padding: 0 !important;
+    margin: 0 auto !important;
+}
+#rsvp .section-title {
+    font-size: clamp(22px, 7vw, 36px) !important;
+    white-space: nowrap !important;
+    margin: 8px 0 14px !important;
+    text-align: center !important;
+}
+#rsvp .guest-pass {
+    background: rgba(255, 255, 255, 0.35) !important;
+    border: 1px solid #c5ab7c !important;
+    border-radius: 12px !important;
+    box-shadow: none !important;
+    padding: 18px 12px !important;
+    margin: 20px auto !important;
+}
+#rsvp .pass-flower {
+    display: none !important;
+}
+#rsvp .rsvp-form {
+    padding: 0 !important;
+    margin: 16px auto 0 !important;
+}
+@media (max-width: 768px) {
+    #rsvp {
+        padding: 30px 20px !important;
+    }
+    #rsvp .section-container {
+        padding: 0 !important;
+    }
+    #rsvp .guest-pass {
+        padding: 16px 12px !important;
+    }
+}
+#rsvp .rsvp-decline-button {
+    background: #e8dcc7 !important;
+    color: #594a35 !important;
+    border: 1px solid #e8dcc7 !important;
+    font-weight: 600 !important;
+    box-shadow: none !important;
+}
+#rsvp .rsvp-decline-button:hover {
+    background: #d9c9ad !important;
+    border-color: #d9c9ad !important;
+}
+.closing-section {
+    background: linear-gradient( to bottom, rgba(0, 0, 0, 0.28), rgba(0, 0, 0, 0.05) 45%, rgba(0, 0, 0, 0.45) ), url("../assets/img/cierre.jpg") center / cover no-repeat !important;
+    width: 100% !important;
+    min-height: 650px !important;
+    margin: 0 !important;
+    padding: 35px 20px !important;
+    box-sizing: border-box;
+    border: none !important;
+}
+.closing-section .closing-content {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    width: 100% !important;
+    max-width: 650px !important;
+    min-height: 580px !important;
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    margin: 0 auto !important;
+    padding: 0 !important;
+}
+.closing-section .eyebrow {
+    color: #ffffff !important;
+    margin: 0 0 12px !important;
+    text-shadow: 0 2px 6px rgba(0,0,0,.55);
+}
+.closing-section .closing-logo-container {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    margin: 0 auto !important;
+}
+.closing-section .closing-logo {
+    width: 100px !important;
+    height: auto !important;
+}
+.closing-section .closing-date {
+    color: #ffffff !important;
+    font-size: 36px !important;
+    margin: 8px 0 0 !important;
+    text-shadow: 0 2px 6px rgba(0,0,0,.55);
+}
+.closing-section .verse-decoration {
+    margin-top: auto !important;
+    margin-bottom: 12px !important;
+}
+.closing-section .bible-verse {
+    background: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 auto 15px !important;
+}
+.closing-section .bible-verse p {
+    color: #ffffff !important;
+    text-shadow: 0 2px 6px rgba(0,0,0,.65);
+}
+.closing-section .bible-verse cite {
+    color: #f2d9a3 !important;
+}
+.closing-section .closing-message {
+    color: #ffffff !important;
+    margin: 0 !important;
+    text-shadow: 0 2px 6px rgba(0,0,0,.65);
+}
+@media (max-width: 768px) {
+    .closing-section {
+        min-height: 560px !important;
+        padding: 25px 18px !important;
+        background-position: center !important;
+    }
+    .closing-section .closing-content {
+        min-height: 510px !important;
+    }
+    .closing-section .closing-logo {
+        width: 85px !important;
+    }
+    .closing-section .closing-date {
+        font-size: 30px !important;
+    }
+    .closing-section .bible-verse p, .closing-section .closing-message {
+        font-size: 13px !important;
+        line-height: 1.6 !important;
+    }
+}
+.closing-section .verse-decoration {
+    display: none !important;
+}
+.closing-section .bible-verse {
+    margin-top: auto !important;
+}
+.closing-section .closing-logo {
+    filter: brightness(0) invert(1) drop-shadow(0 2px 5px rgba(0,0,0,.35)) !important;
+}

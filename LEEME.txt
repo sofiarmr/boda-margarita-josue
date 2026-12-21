@@ -1,0 +1,1 @@
+Base sin fotografías. Carrusel único de 12 espacios. Agregar propuesta-01.webp hasta propuesta-12.webp en assets/img (4:5). Conservar logo-sa.png. Fondos claros provisionales. Audio no incluido; RSVP en demostración.

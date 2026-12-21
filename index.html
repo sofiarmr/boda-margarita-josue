@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Invitación de boda de Sofía &amp; Aarón" name="description"/>
+<meta content="#fffdf9" name="theme-color"/>
+
+<title>Sofía &amp; Aarón</title>
+<!-- =========================================
+
+         LOGO DEL NAVEGADOR / FAVICON 
+
+    ========================================== -->
+<link href="assets/img/logo-sa.png" rel="icon" type="image/png"/>
+<link href="assets/img/logo-sa.png" rel="apple-touch-icon"/>
+<!-- GOOGLE FONTS -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cookie&amp;family=Nunito+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- CSS -->
+<link href="css/styles.css" rel="stylesheet"/>
+<link href="css/sobre.css" rel="stylesheet"/>
+<link href="css/fotografias.css" rel="stylesheet"/>
+</head>
+<body class="invitation-locked">
+<!-- SOBRE INTERACTIVO: se abre antes de mostrar la invitación -->
+<div aria-label="Abrir invitación de boda" aria-modal="true" class="invitation-gate" id="invitation-gate" role="dialog">
+<div aria-hidden="true" class="gate-glow"></div>
+
+<button aria-label="Abrir invitación de Sofía y Aarón" class="envelope-button" id="open-invitation" type="button">
+<span class="envelope-stage">
+<span class="envelope-letter"><span>Sofía &amp; Aarón</span></span>
+<span class="envelope-back-panel"></span>
+<span class="envelope-flap"></span>
+<span class="envelope-front-panel"></span>
+<span class="envelope-seal"><img alt="SA" src="assets/img/logo-sa.png"/></span>
+</span>
+</button>
+<p class="gate-names">Sofía <em>&amp;</em> Aarón</p>
+
+
+</div>
+<!-- =========================================
+
+         MÚSICA
+
+    ========================================== -->
+<button aria-label="Reproducir música" class="music-button" id="music-button" type="button">
+<span class="music-icon" id="music-icon">
+
+            ♪
+
+        </span>
+<span class="music-equalizer" id="music-equalizer">
+<i></i>
+<i></i>
+<i></i>
+</span>
+</button>
+<audio id="wedding-music" loop="" preload="metadata">
+<source src="assets/audio/LaBendición.mp3" type="audio/mpeg"/>
+
+
+
+        Tu navegador no soporta reproducción de audio.
+
+
+
+    </audio>
+<!-- =========================================
+
+         PORTADA
+
+    ========================================== -->
+<header class="hero" id="inicio">
+<div class="hero-content">
+<h1 class="hero-names">
+<span>
+
+                    Sofía
+
+                </span>
+<span class="ampersand">
+
+                    &amp;
+
+                </span>
+<span>
+
+                    Aarón
+
+                </span>
+</h1>
+<p class="hero-phrase">
+
+
+
+                Una historia, un sí y toda una vida por delante.
+
+
+
+            </p>
+<a aria-label="Descubrir invitación" class="discover" href="#bienvenida">
+<span>Desliza y descubre lo que nos espera</span><br/><br/>
+<span class="discover-arrow">
+
+                    ↓
+
+                </span>
+</a>
+</div>
+</header>
+<main>
+<!-- =========================================
+
+             BIENVENIDA
+
+        ========================================== -->
+<section class="section welcome-section" id="bienvenida">
+<div class="section-container reveal">
+<p class="eyebrow">El amor nos trajo hasta aquí</p>
+<h2 class="section-title">
+
+
+
+                    Nuestro gran día
+
+
+
+                </h2>
+<div class="ornament">
+<span></span>
+<i>✦</i>
+<span></span>
+</div>
+<p class="section-text">
+
+
+
+                    Hay momentos que se vuelven aún más especiales
+
+                    cuando podemos compartirlos con las personas
+
+                    que forman parte de nuestra historia.
+
+
+
+                </p>
+<p class="section-text">
+
+
+
+                    Por eso queremos que nos acompañes a celebrar
+
+                    el comienzo de esta nueva etapa.
+
+
+
+                </p>
+<div class="signature">
+
+
+
+                    Sofía &amp; Aarón
+
+
+
+                </div>
+</div>
+</section>
+<!-- =========================================
+
+             CONTADOR
+
+        ========================================== -->
+<section class="section countdown-section" id="contador">
+<div class="section-container reveal">
+<p class="eyebrow">
+
+
+
+                    Falta cada vez menos
+
+
+
+                </p>
+<div class="countdown">
+<div class="countdown-item">
+<span id="days">--</span>
+<small>
+
+                            DÍAS
+
+                        </small>
+</div>
+<div class="countdown-item">
+<span id="hours">
+
+                            00
+
+                        </span>
+<small>
+
+                            HORAS
+
+                        </small>
+</div>
+<div class="countdown-item">
+<span id="minutes">
+
+                            00
+
+                        </span>
+<small>
+
+                            MIN
+
+                        </small>
+</div>
+<div class="countdown-item">
+<span id="seconds">
+
+                            00
+
+                        </span>
+<small>
+
+                            SEG
+
+                        </small>
+</div>
+</div>
+<p class="countdown-note">
+
+
+
+                    27 de marzo de 2027
+
+
+
+                </p>
+</div>
+</section>
+<!-- =========================================
+
+             NUESTRA HISTORIA
+
+        ========================================== -->
+<section class="section story-section">
+<div class="section-container reveal">
+<p class="eyebrow">
+
+
+
+                    Nuestra historia
+
+
+
+                </p>
+<h2 class="section-title">
+
+
+
+                    Todo comenzó con una melodía
+
+
+
+                </h2>
+<div class="piano-symbol">
+<span class="music-note note-one">
+
+                        ♪
+
+                     ♡</span>
+<div class="piano">
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+</div>
+<span class="music-note note-two">
+
+                        ♫
+
+                     ♡</span>
+</div>
+<p class="story-date">
+
+
+
+                    12 · 11 · 2021
+
+
+
+                </p>
+<p class="section-text">Nos conocimos en uno de los lugares más especiales para ambos. </br>
+    Lo que comenzó como una sencilla lección de piano que el novio iba a impartir se convirtió, 
+    sin que lo imagináramos, en el inicio de algo maravilloso.</p>
+<blockquote class="story-quote">
+
+
+
+                    “Sin saberlo, aquella primera lección
+
+                    sería también la primera nota de
+
+                    una gran historia.”
+
+
+
+                </blockquote>
+<div class="proposal-block"><p class="eyebrow">12 · 12 · 2026</p><h3 class="section-title">Un sí para toda la vida</h3><div class="photo-sequence" id="proposal-slider" aria-label="Secuencia de la propuesta"><div class="sequence-stage"><div class="sequence-frame"></div><button type="button" class="gallery-nav gallery-prev" aria-label="Foto anterior"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" class="gallery-nav gallery-next" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><div class="proposal-progress" aria-label="Elegir fotografía"></div><div class="gallery-indicator" aria-live="polite">1 / 12</div></div></div>
+</div>
+</section>
+<!-- =========================================
+
+             GALERÍA
+
+        ========================================== -->
+
+<!-- =========================================
+
+             EVENTO
+
+        ========================================== -->
+<section class="section event-section">
+<div class="section-container reveal">
+<p class="eyebrow">Celebremos juntos</p>
+<div class="wedding-arch">
+<div class="arch-line"></div>
+<div class="arch-greenery arch-left">
+<i class="arch-leaf a1"></i>
+<i class="arch-leaf a2"></i>
+<i class="arch-leaf a3"></i>
+<i class="arch-leaf a4"></i>
+<i class="arch-flower coral af1"></i>
+<i class="arch-flower yellow af2"></i>
+<i class="arch-flower cream af3"></i>
+</div>
+<div class="arch-greenery arch-right">
+<i class="arch-leaf a1"></i>
+<i class="arch-leaf a2"></i>
+<i class="arch-leaf a3"></i>
+<i class="arch-leaf a4"></i>
+<i class="arch-flower coral af1"></i>
+<i class="arch-flower yellow af2"></i>
+<i class="arch-flower cream af3"></i>
+</div>
+<div class="arch-content">
+<span class="arch-small">
+
+
+
+                            Ceremonia civil
+
+
+
+                        </span>
+<span class="arch-ampersand">
+
+
+
+                            &amp;
+
+
+
+                        </span>
+<span class="arch-small">
+
+
+
+                            Recepción
+
+
+
+                        </span>
+<div class="arch-divider"></div>
+<h3>27 | MARZO | 2027</h3>
+<div class="venue">
+
+
+
+                            Bellanova
+
+
+
+                        </div>
+<p>
+
+
+
+                            San Miguel, El Salvador
+
+
+
+                        </p>
+<div class="location-buttons">
+<a class="button button-primary" href="https://maps.app.goo.gl/dCVUWZLUjU95miAE6" rel="noopener noreferrer" target="_blank">
+<span class="button-icon">
+
+                            ⌖
+
+                        </span>
+
+
+
+                        Google Maps
+
+
+
+                    </a>
+<a class="button button-primary" href="https://ul.waze.com/ul?venue_id=178192519.1781663042.15041294&amp;overview=yes&amp;utm_campaign=default&amp;utm_source=waze_website&amp;utm_medium=lm_share_location" rel="noopener noreferrer" target="_blank">
+<span class="button-icon">
+
+                            ⌖
+
+                        </span>
+
+
+
+                        Waze
+
+
+
+                    </a>
+</div></div>
+</div>
+<!-- UBICACIÓN -->
+
+</div>
+</section>
+<!-- =========================================
+
+             CÓDIGO DE VESTIMENTA
+
+        ========================================== -->
+<section class="section punctuality-section" aria-label="Puntualidad">
+  <div class="section-container reveal">
+    <svg class="punctuality-clock" viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+      <circle cx="50" cy="50" r="44"/>
+      <path d="M50 12v5 M88 50h-5 M50 88v-5 M12 50h5"/>
+      <path d="M50 50V29"/>
+      <path class="punctuality-hand" d="M50 50V17"/>
+      <circle cx="50" cy="50" r="2.5" fill="currentColor"/>
+    </svg>
+    <p class="section-text punctuality-copy">Tu presencia es muy especial para nosotros. Te agradecemos tu puntualidad para que podamos compartir y disfrutar juntos cada instante de este gran día.</p>
+  </div>
+</section>
+
+<figure class="romantic-photo" hidden></figure>
+<section class="section dress-section">
+<div class="section-container reveal">
+<p class="eyebrow">
+
+
+
+                    Para nuestro día
+
+
+
+                </p>
+<h2 class="section-title">
+
+
+
+                    Código de vestimenta
+
+
+
+                </h2>
+<p class="dress-title">
+
+
+
+                    Formal
+
+
+
+                </p>
+<p class="section-text">
+
+
+
+                    Celebraremos al aire libre, rodeados de naturaleza.
+
+                    Queremos que te sientas elegante, pero también
+
+                    cómodo para disfrutar cada momento.
+
+
+
+                </p>
+<div class="dress-tips">
+<div class="dress-tip">
+
+<div>
+<h3>
+
+                                Damas
+
+                            </h3>
+<p>
+
+
+
+                                Agradecemos elegir vestidos elegantes, de largo midi o largo, evitando escotes pronunciados, prendas demasiado cortas o reveladoras.
+
+
+
+                            </p>
+</div>
+</div>
+<div class="dress-tip">
+
+<div>
+<h3>
+
+                                Caballeros
+
+                            </h3>
+<p>
+
+
+
+                                Sugerimos una vestimenta formal y elegante.
+
+
+
+                            </p>
+</div>
+</div>
+<div class="dress-tip">
+
+<div>
+<h3>
+
+                                Un pequeño consejo
+
+                            </h3>
+<p>
+
+
+
+                                Al ser una boda de jardín, recomendamos
+
+                                elegir calzado cómodo y adecuado para
+
+                                superficies naturales.
+
+
+
+                            </p>
+</div>
+</div>
+</div>
+<!-- PALETA -->
+<div class="guest-palette">
+<p class="palette-title">
+
+
+
+                        Inspírate en tonos suaves
+
+
+
+                    </p>
+<p class="palette-description">Estos colores son solamente una referencia.<br/>Puedes elegir el tono que mejor vaya contigo.</p>
+<div class="palette-row">
+<div class="color-item">
+<span class="color-circle pastel-blue"></span>
+<small>
+
+                                Celeste
+
+                            </small>
+</div>
+<div class="color-item">
+<span class="color-circle lavender"></span>
+<small>
+
+                                Lavanda
+
+                            </small>
+</div>
+<div class="color-item palette-core">
+<span class="color-circle butter"></span>
+<small>
+
+                                Butter
+
+                            </small>
+</div>
+<div class="color-item palette-core">
+<span class="color-circle ivory"></span>
+<small>
+
+                                Marfil
+
+                            </small>
+</div>
+<div class="color-item palette-core">
+<span class="color-circle coral"></span>
+<small>
+
+                                Coral
+
+                            </small>
+</div>
+<div class="color-item palette-core">
+<span class="color-circle sage"></span>
+<small>
+
+                                Verde
+
+                            </small>
+</div>
+<div class="color-item">
+<span class="color-circle peach"></span>
+<small>
+
+                                Durazno
+
+                            </small>
+</div>
+<div class="color-item">
+<span class="color-circle dusty-pink"></span>
+<small>
+
+                                Rosa
+
+                            </small>
+</div>
+</div>
+<div class="white-reserved-note"><p>Con mucho cariño, les pedimos reservar el color <strong>blanco</strong> exclusivamente para <strong>los novios</strong>.</p></div>
+</div>
+</div>
+</section>
+<!-- =========================================
+
+             REGALO
+
+        ========================================== -->
+<section class="section gift-section"><div class="section-container reveal"><p class="eyebrow">Lo más importante es compartir</p><p class="section-text gift-copy">El mejor regalo será contar con tu presencia y compartir juntos este día tan especial. Para quienes deseen acompañarnos con un detalle, hemos elegido la modalidad de <em>regalo en sobre</em>.</p><div aria-label="Regalo en sobre" class="gift-envelope">✉</div></div></section>
+<!-- =========================================
+
+             RSVP
+
+        ========================================== -->
+<section class="section rsvp-section" id="rsvp">
+<div class="section-container reveal">
+<p class="eyebrow">
+
+
+
+                    Queremos celebrar contigo
+
+
+
+                </p>
+<h2 class="section-title">
+
+
+
+                    Confirma tu asistencia
+
+
+
+                </h2>
+<p class="section-text">
+
+
+
+                    Hemos reservado especialmente estos lugares
+
+                    para ustedes.
+
+
+
+                </p>
+<div class="guest-pass">
+<div class="pass-flower">
+
+
+
+                        ♡
+
+
+
+                    </div>
+<p class="pass-label">
+
+
+
+                        Invitación especial para
+
+
+
+                    </p>
+<h3 id="guest-family">
+
+
+
+                        Familia Invitada
+
+
+
+                    </h3>
+<div class="pass-divider"></div>
+<p>
+
+
+
+                        Hemos reservado
+
+
+
+                        <strong id="guest-spaces">
+
+
+
+                            2 lugares
+
+
+
+                        </strong>
+
+
+
+                        para ustedes.
+
+
+
+                    </p>
+</div>
+<form class="rsvp-form" id="rsvp-form">
+<div id="guest-fields"></div>
+<button class="button button-primary rsvp-button" type="submit">
+
+
+
+                        Confirmar asistencia
+
+
+
+                    </button>
+<button class="button button-outline rsvp-decline-button" id="rsvp-decline" type="button">Lo sentimos, no podremos asistir</button>
+</form>
+<p class="form-message" id="form-message"></p>
+</div>
+</section>
+<!-- =========================================
+
+             CIERRE
+
+        ========================================== -->
+
+<section class="closing-section">
+<div class="closing-content reveal">
+<p class="eyebrow">Así comienza nuestra historia</p>
+<!-- LOGO SOFÍA & AARÓN -->
+<div class="closing-logo-container">
+<img alt="Monograma Sofía y Aarón" class="closing-logo" src="assets/img/logo-sa.png"/>
+</div>
+<p class="closing-date">
+
+
+
+                    27 · 03 · 2027
+
+
+
+                </p>
+<div class="verse-decoration">
+<span></span>
+<i>
+
+                        ♡
+
+                    </i>
+<span></span>
+</div>
+<blockquote class="bible-verse">
+<p>
+
+
+
+                        “Y si alguno prevaleciere contra uno,
+
+                        dos le resistirán; y cordón de tres
+
+                        dobleces no se rompe pronto.”
+
+
+
+                    </p>
+<cite>
+
+
+
+                        Eclesiastés 4:12
+
+
+
+                    </cite>
+</blockquote>
+<p class="closing-message">Siempre de la mano de Dios, gracias por ser parte de nuestra bella historia.</p>
+</div>
+</section>
+</main>
+<!-- =========================================
+
+         DERECHOS DE AUTOR
+
+    ========================================== -->
+<footer class="site-footer">
+<p>
+
+
+
+            © 2027 Sofía Romero. Todos los derechos reservados.
+
+
+
+        </p>
+<p class="footer-credit">
+
+
+
+            Diseñado y desarrollado por Sofía Romero.
+
+
+
+        </p>
+</footer>
+<!-- =========================================
+
+         JAVASCRIPT
+
+    ========================================== -->
+<script src="js/sobre.js"></script>
+<script src="js/app.js"></script><script src="js/rsvp.js"></script></body>
+</html>
