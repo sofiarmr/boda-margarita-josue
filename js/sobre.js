@@ -22,6 +22,6 @@
       button.tabIndex = -1;
       const main = document.getElementById('inicio');
       if (main) main.scrollIntoView({behavior:'instant',block:'start'});
-    }, 6000);
+    }, 7000);
   });
 })();
